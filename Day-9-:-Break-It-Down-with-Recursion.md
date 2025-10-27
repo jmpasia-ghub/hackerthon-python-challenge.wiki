@@ -1,6 +1,6 @@
 ## Solution
 
-[My solution](https://github.com/jmpasia-ghub/hackerthon-python-challenge/blob/main/solution_9)
+[My python solution](https://github.com/jmpasia-ghub/hackerthon-python-challenge/blob/main/solution_9)
 
 ## Objective
 Today, we are learning about an algorithmic concept called recursion. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-recursion/tutorial) tab for learning materials and an instructional video.
