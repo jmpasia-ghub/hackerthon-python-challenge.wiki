@@ -1,6 +1,6 @@
 ## Solution
 
-[My python solution](https://www.example.com)
+[My python solution](https://github.com/jmpasia-ghub/hackerthon-python-challenge/blob/main/solution_8)
 
 ## Objective
 Today, we're learning about Key-Value pair mappings using a Map or Dictionary data structure. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-dictionaries-and-maps/tutorial) tab for learning materials and an instructional video!
