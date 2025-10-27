@@ -26,22 +26,30 @@ On a new line for each query, print Not found if the name has no corresponding e
 ## Sample Input
 
 3
+
 sam 99912222
+
 tom 11122222
+
 harry 12299933
+
 sam
+
 edward
+
 harry
-Sample Output
+
+## Sample Output
 
 sam=99912222
+
 Not found
+
 harry=12299933
 
 ## Explanation
 
 We add the following  (Key,Value) pairs to our map so it looks like this:
-
 
 We then process each query and print key=value if the queried  is found in the map; otherwise, we print Not found.
 
