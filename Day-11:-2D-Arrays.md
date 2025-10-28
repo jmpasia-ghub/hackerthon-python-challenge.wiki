@@ -1,5 +1,5 @@
 ## Solution
-[My solution in python](https://github.com/jmpasia-ghub/hackerthon-python-challenge/blob/main/solution_11.py)
+[My python solution](https://github.com/jmpasia-ghub/hackerthon-python-challenge/blob/main/solution_11.py)
 
 ## Objective
 We are building on our knowledge of arrays by adding another dimension. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-2d-arrays/tutorial) tab for learning materials and an instructional video.
