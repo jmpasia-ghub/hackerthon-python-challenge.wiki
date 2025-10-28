@@ -1,5 +1,9 @@
+## Solution
+
+[My python solution](https://github.com/jmpasia-ghub/hackerthon-python-challenge/blob/main/solution_10.py)
+
 ## Objective
-Today, we're working with binary numbers. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-binary-numbers/tutorial) tab for learning materials and an instructional video!
+We're working with binary numbers. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-binary-numbers/tutorial) tab for learning materials and an instructional video!
 
 ## Task
 Given a base-10 integer, __n__ , convert it to binary (base-2). Then find and print the base-10 integer denoting the maximum number of consecutive 1's in __n__'s binary representation. When working with different bases, it is common to show the base as a subscript.
