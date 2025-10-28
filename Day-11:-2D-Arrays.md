@@ -1,3 +1,6 @@
+## Solution
+[My solution in python](https://github.com/jmpasia-ghub/hackerthon-python-challenge/blob/main/solution_11.py)
+
 ## Objective
 We are building on our knowledge of arrays by adding another dimension. Check out the [Tutorial](https://www.hackerrank.com/challenges/30-2d-arrays/tutorial) tab for learning materials and an instructional video.
 
@@ -36,7 +39,7 @@ Print the maximum hourglass sum in __A__ .
 
 ## Sample Input
 
-1 1 1 0 0 0
+1 1 1 0 0 0  
 0 1 0 0 0 0  
 1 1 1 0 0 0  
 0 0 2 4 4 0  
